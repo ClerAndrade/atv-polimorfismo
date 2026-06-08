@@ -1,0 +1,11 @@
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\bin\Debug\net10.0\ProcessoSeletivo.Dominio.deps.json
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\bin\Debug\net10.0\ProcessoSeletivo.Dominio.dll
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\bin\Debug\net10.0\ProcessoSeletivo.Dominio.pdb
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\ProcessoSeletivo.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\ProcessoSeletivo.Dominio.AssemblyInfoInputs.cache
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\ProcessoSeletivo.Dominio.AssemblyInfo.cs
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\ProcessoSeletivo.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\ProcessoSeletivo.Dominio.dll
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\refint\ProcessoSeletivo.Dominio.dll
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\ProcessoSeletivo.Dominio.pdb
+C:\Users\Usuario\tarefinha\ProcessoSeletivo.Dominio\obj\Debug\net10.0\ref\ProcessoSeletivo.Dominio.dll

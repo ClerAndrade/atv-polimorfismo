@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProcessoSeletivo.Dominio/ProcessoSeletivo.Dominio.csproj" />
+  <Project Path="ProcessoSeletivo.Execucao/ProcessoSeletivo.Execucao.csproj" />
+</Solution>
